@@ -1,5 +1,5 @@
 # TT-S7-Project-ConnectaTel
-Tripleten Student Project
+Tripleten Student Project - Statistical Analysis
 
 # Customer Behavior & Plan Analysis — ConnectaTel
 
